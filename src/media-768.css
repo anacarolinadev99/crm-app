@@ -1,0 +1,42 @@
+@media (min-width: 48em) {
+    html {
+        font-size: 56.25%;
+    }
+
+    .client-panel-container {
+        align-items: center;
+    }
+
+    .search-container {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .client-info-container.open {
+        width: 100%;
+        max-width: 40rem;
+    }
+    .client-info-show {
+        margin-left: 2rem;
+    }
+
+    .clients-list-container ul li,
+    .title-List {
+        justify-content: space-evenly;
+    }
+
+    .clients-list-container ul li p:nth-child(1),
+    .title-List span:nth-child(1) {
+        width: 20rem;
+    }
+
+    .clients-list-container ul li p:nth-child(2),
+    .title-List span:nth-child(2) {
+        width: 30rem;
+    }
+
+    .clients-list-container ul li p:nth-child(3),
+    .title-List span:nth-child(3) {
+        width: 10rem;
+    }
+}
